@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "GAM106_ASM_01/1.0.0": {
+        "runtime": {
+          "GAM106_ASM_01.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "GAM106_ASM_01/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
