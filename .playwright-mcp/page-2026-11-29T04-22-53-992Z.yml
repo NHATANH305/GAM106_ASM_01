@@ -1,0 +1,46 @@
+- generic [active] [ref=f1e1]:
+  - banner [ref=f1e2]:
+    - generic [ref=f1e3]:
+      - link "Sương Lĩnh" [ref=f1e4] [cursor=pointer]:
+        - /url: /
+      - navigation [ref=f1e5]:
+        - link "Ba lớp" [ref=f1e6] [cursor=pointer]:
+          - /url: /#lop
+        - link "Đăng nhập" [ref=f1e7] [cursor=pointer]:
+          - /url: /dang-nhap
+        - link "Tài khoản" [ref=f1e8] [cursor=pointer]:
+          - /url: /tai-khoan
+  - main [ref=f1e9]:
+    - heading "Đăng nhập hoặc tạo tài khoản" [level=1] [ref=f1e10]
+    - generic [ref=f1e11]:
+      - generic [ref=f1e12]:
+        - heading "Đăng nhập" [level=2] [ref=f1e13]
+        - generic [ref=f1e14]:
+          - generic [ref=f1e15]:
+            - text: Tên đăng nhập
+            - textbox "Tên đăng nhập" [ref=f1e16]
+          - generic [ref=f1e17]:
+            - text: Mật khẩu
+            - textbox "Mật khẩu" [ref=f1e18]
+          - button "Đăng nhập" [ref=f1e19] [cursor=pointer]
+      - generic [ref=f1e20]:
+        - heading "Tạo tài khoản" [level=2] [ref=f1e21]
+        - generic [ref=f1e22]:
+          - generic [ref=f1e23]:
+            - text: Tên đăng nhập
+            - textbox "Tên đăng nhập" [ref=f1e24]
+          - generic [ref=f1e25]:
+            - text: Mật khẩu
+            - textbox "Mật khẩu" [ref=f1e26]
+          - button "Tạo tài khoản" [ref=f1e27] [cursor=pointer]
+  - contentinfo [ref=f1e28]:
+    - generic [ref=f1e29]:
+      - paragraph [ref=f1e30]: Sương Lĩnh — game nhập vai do sinh viên GAM106 xây dựng.
+      - navigation [ref=f1e31]:
+        - link "Đăng nhập" [ref=f1e32] [cursor=pointer]:
+          - /url: /dang-nhap
+        - link "Tài khoản" [ref=f1e33] [cursor=pointer]:
+          - /url: /tai-khoan
+        - link "Nguồn ảnh" [ref=f1e34] [cursor=pointer]:
+          - /url: /nguon-anh
+  - button "Open Next.js Dev Tools" [ref=f1e40] [cursor=pointer]
