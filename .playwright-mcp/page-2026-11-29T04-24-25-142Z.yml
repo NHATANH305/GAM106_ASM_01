@@ -1,0 +1,65 @@
+- generic [active] [ref=f3e1]:
+  - banner [ref=f3e2]:
+    - generic [ref=f3e3]:
+      - link "Sương Lĩnh" [ref=f3e4] [cursor=pointer]:
+        - /url: /
+      - navigation [ref=f3e5]:
+        - link "Ba lớp" [ref=f3e6] [cursor=pointer]:
+          - /url: /#lop
+        - link "Đăng nhập" [ref=f3e7] [cursor=pointer]:
+          - /url: /dang-nhap
+        - link "Tài khoản" [ref=f3e8] [cursor=pointer]:
+          - /url: /tai-khoan
+  - main [ref=f3e9]:
+    - generic [ref=f3e10]:
+      - img "Lâu đài cổ trong làn sương sớm" [ref=f3e12]
+      - generic [ref=f3e14]:
+        - heading "Sương Lĩnh, game nhập vai" [level=1] [ref=f3e15]
+        - paragraph [ref=f3e16]: Khám phá vùng đất bị sương bao phủ, chọn lớp nhân vật và viết tiếp câu chuyện của riêng bạn.
+        - generic [ref=f3e17]:
+          - link "Tạo tài khoản" [ref=f3e18] [cursor=pointer]:
+            - /url: /dang-nhap
+          - link "Xem ba lớp" [ref=f3e19] [cursor=pointer]:
+            - /url: "#lop"
+    - generic [ref=f3e20]:
+      - heading "Thế giới game" [level=2] [ref=f3e21]
+      - paragraph [ref=f3e22]: Sương Lĩnh là vùng đất của những lâu đài cổ và rừng sương quanh năm. Người chơi bắt đầu từ một nhân vật cấp 1 và dần mở ra những vùng đất mới.
+      - img "Rừng sương và dãy núi trong thế giới game" [ref=f3e24]
+    - generic [ref=f3e25]:
+      - heading "Ba lớp nhân vật" [level=2] [ref=f3e26]
+      - generic [ref=f3e27]:
+        - article [ref=f3e28]:
+          - img "Kiếm và khiên của lớp Warrior" [ref=f3e30]
+          - heading "Warrior" [level=3] [ref=f3e31]
+          - paragraph [ref=f3e32]: Tiền tuyền cứng cáp, đứng đầu hàng trận và giữ vững đội hình.
+        - article [ref=f3e33]:
+          - img "Gậy phép và ngôi sao của lớp Mage" [ref=f3e35]
+          - heading "Mage" [level=3] [ref=f3e36]
+          - paragraph [ref=f3e37]: Điều khiển phép thuật từ xa, gây sát thương diện rộng.
+        - article [ref=f3e38]:
+          - img "Cung và mũi tên của lớp Archer" [ref=f3e40]
+          - heading "Archer" [level=3] [ref=f3e41]
+          - paragraph [ref=f3e42]: Bắn chính xác từ khoảng cách xa, linh hoạt trên chiến trường.
+    - generic [ref=f3e43]:
+      - heading "Chỉ số nhân vật" [level=2] [ref=f3e44]
+      - paragraph [ref=f3e45]: Cấp từ 1 đến 100, máu khởi đầu 100 và có thể tăng tới 100.000. Tên nhân vật dài 2 đến 50 ký tự; mật khẩu tối thiểu 6 ký tự.
+      - img "Biểu đồ giới hạn cấp và máu của nhân vật" [ref=f3e47]
+    - generic [ref=f3e48]:
+      - heading "Ba bước vào game" [level=2] [ref=f3e49]
+      - paragraph [ref=f3e50]: Đăng ký tài khoản, đăng nhập để nhận token, rồi tạo nhân vật đầu tiên.
+      - img "Ba bước đăng ký, đăng nhập và tạo nhân vật" [ref=f3e52]
+      - paragraph [ref=f3e53]:
+        - link "Tạo tài khoản" [ref=f3e54] [cursor=pointer]:
+          - /url: /dang-nhap
+  - contentinfo [ref=f3e55]:
+    - generic [ref=f3e56]:
+      - paragraph [ref=f3e57]: Sương Lĩnh — game nhập vai do sinh viên GAM106 xây dựng.
+      - navigation [ref=f3e58]:
+        - link "Đăng nhập" [ref=f3e59] [cursor=pointer]:
+          - /url: /dang-nhap
+        - link "Tài khoản" [ref=f3e60] [cursor=pointer]:
+          - /url: /tai-khoan
+        - link "Nguồn ảnh" [ref=f3e61] [cursor=pointer]:
+          - /url: /nguon-anh
+  - button "Open Next.js Dev Tools" [ref=f3e67] [cursor=pointer]
+  - alert [ref=f3e71]
